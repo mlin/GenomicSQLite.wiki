@@ -1,1 +1,1 @@
-Start with the **[GenomicSQLite documentation](https://mlin.github.io/GenomicSQLite)**. We use this wiki just to record development processes & other internal notes.
+Start with the **[GenomicSQLite documentation](https://mlin.github.io/GenomicSQLite)**. We use this wiki just for internal notes.
